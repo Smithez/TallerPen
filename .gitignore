@@ -1,0 +1,22 @@
+# PHP
+/vendor/
+composer.lock
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Configuración local
+/config/local.php
+
+# Archivos temporales
+*.log
+*.cache
+*.tmp
+
+# Dependencias y archivos del sistema
+.DS_Store
+Thumbs.db
